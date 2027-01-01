@@ -1,0 +1,33 @@
+{
+  "name": "my RT PROJECT",
+  "short_name": "my RT PROJECT",
+  "description": "Private, mobile-first radiation oncology research prototype for tracking a single GTV or visible target during external beam radiotherapy. Synthetic-data mode by default. Not for clinical decisions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0b4a96",
+  "lang": "en-GB",
+  "categories": ["medical", "education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
