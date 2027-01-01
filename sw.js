@@ -2,7 +2,7 @@
  * Strictly caches local app shell assets only. Never caches patient/uploaded data
  * or sends any external network requests.
  */
-const CACHE_NAME = 'contour-rt-shell-v0.3.1';
+const CACHE_NAME = 'contour-rt-shell-v0.3.2';
 const SHELL_ASSETS = [
   './',
   './index.html',
